@@ -166,7 +166,7 @@ taskflow-api/
 
 <div align="center">
 
-**Farbod** — Full-Stack Developer (Python · Django · JavaScript)
+**pixel24-0** — Full-Stack Developer (Python · Django · JavaScript)
 
 [![Email](https://img.shields.io/badge/email-syx4000.s%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:syx4000.s@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-pixel24--0-181717?logo=github&logoColor=white)](https://github.com/pixel24-0)
